@@ -8,6 +8,13 @@ width: width of the viewer (fixed to 16:9 atm)
 Examples: content/resources/linux-101.md
 #}
 
+{% if pdf is starting_with("https://") or pdf is starting_with("http://") %}
+  {% set url = pdf %}
+{% else %}
+  {% set url = get_url(path=pdf) %}
+{% endif %}
 <div class="pdf ratio ratio-16x9 m-3">
-  <object data="{{config.base_url | safe}}{{ pdf | safe}}" width="{% if width %}width{% else %}100%{%endif%}"></object>
+  <object data="{{ url }}" type="application/pdf" width="{{ width | default(value='100%') }}">
+    <a href="{{ url }}">Download PDF</a>
+  </object>
 </div>
