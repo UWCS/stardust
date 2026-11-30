@@ -1,35 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>404 - UWCS</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 - UWCS</title>
 </head>
-
 <body>
-    <h1>404 Page Not found :(</h1>
-    <p id="404-paragraph">
-        <a href="/">Click here to go back to the homepage</a>
-    </p>
-
-    <script>
-        async function main() {
-            //gets current url and replaces uwcs with old.uwcs
-            var currentHref = document.URL;
-            var currentHostname = new URL(currentHref).hostname;
-            var newHref = currentHref.replace(currentHostname, "old." + currentHostname);
-            await get_url(newHref);
-
-            async function get_url(newHref) {
-                var valid = await fetch(newHref);
-                if (valid.status == 200) {
-                    document.getElementById("404-paragraph").innerHTML = "If you followed a link to get here it might exist at <a href='" + newHref + "'>" + newHref + "</a>";
-                }
-            }
-        }
-        main();
-    </script>
+  <main>
+    <h1>404 — Page not found :(</h1>
+    <p><a href="/">Return to the homepage</a></p>
+    <p id="legacy-link" hidden>This page may be available on <a id="legacy-target">our old website</a>.</p>
+  </main>
+  <script>
+    if (location.hostname === "uwcs.co.uk") {
+      const target = new URL("https://old.uwcs.co.uk");
+      target.pathname = location.pathname;
+      document.getElementById("legacy-target").href = target.href;
+      document.getElementById("legacy-link").hidden = false;
+    }
+  </script>
 </body>
-
 </html>
