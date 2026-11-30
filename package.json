@@ -1,4 +1,11 @@
 {
+  "scripts": {
+    "build": "sh ./build.sh",
+    "build:prod": "sh ./build.sh prod",
+    "build:draft": "sh ./build.sh draft",
+    "serve": "./bin/zola serve",
+    "serve:draft": "./bin/zola --config config.draft.toml serve --drafts --port 1112"
+  },
   "devDependencies": {
     "purgecss": "8.0.0"
   }

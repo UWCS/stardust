@@ -33,12 +33,15 @@ jobs:
 
       - name: Setup Node
         uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
 
       - name: Install PurgeCSS per package-lock
         run: npm ci --ignore-scripts --no-audit --no-fund
 
       - name: Build site
-        run: sh ./build.sh
+        run: npm run build
 
       - name: Set up Docker Buildx
         if: github.event_name != 'pull_request'

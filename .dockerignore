@@ -1,0 +1,9 @@
+**
+!Dockerfile
+!nginx.conf
+!prod/
+!prod/public/
+!prod/public/**
+!draft/
+!draft/public/
+!draft/public/**
