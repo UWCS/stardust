@@ -485,8 +485,8 @@ Raven to look at ~~when they're a bit bored and don't have the attention span to
     - Primarily stuff e.g. in `content/resources/` *may* benefit from e.g. being in their own repo and kinda "dropped in"
 
 <!-- Repo info badges -->
-[build-shield]: https://img.shields.io/github/actions/workflow/status/UWCS/stardust/deploy.yaml?branch=master&style=for-the-badge
-[build-url]: https://github.com/UWCS/stardust/actions/workflows/deploy.yaml
+[build-shield]: https://img.shields.io/github/actions/workflow/status/UWCS/stardust/deploy.yml?branch=master&style=for-the-badge
+[build-url]: https://github.com/UWCS/stardust/actions/workflows/deploy.yml
 
 [contributors-shield]: https://img.shields.io/github/contributors/UWCS/stardust.svg?style=for-the-badge
 [contributors-url]: https://github.com/UWCS/stardust/graphs/contributors
