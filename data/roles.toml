@@ -205,3 +205,14 @@ title = "Sports Officer"
 plural = "Sports Officers"
 cat_weight = 1
 people = ["Zach Beardsmore", "Alfie Joyce"]
+
+
+[barbecue]
+email = "placeholder@uwcs.co.uk"
+weight = 17
+
+[barbecue.roles.barbecue_officer]
+title = "Barbecue Officer"
+plural = "Barbecue Officers"
+cat_weight = 1
+people = ["Potentially you"]
