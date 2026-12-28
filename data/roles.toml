@@ -142,7 +142,7 @@ weight = 11
 title = "Postgraduate Rep"
 plural = "Postgraduate Reps"
 cat_weight = 1
-people = ["Raven Lucia"]
+people = ["Adityaa Anand"]
 
 [social]
 email = "socials@uwcs.co.uk"
@@ -184,7 +184,7 @@ weight = 14
 title = "Publicity Officer"
 plural = "Publicity Officers"
 cat_weight = 1
-people = ["Jakub Kisielewski", "Mikey Tan-Sikorski"]
+people = ["Laurence Howe", "Mikey Tan-Sikorski"]
 
 [ball]
 email = "ball@uwcs.co.uk"
@@ -205,3 +205,14 @@ title = "Sports Officer"
 plural = "Sports Officers"
 cat_weight = 1
 people = ["Zach Beardsmore", "Alfie Joyce"]
+
+
+[barbecue]
+email = "socials@uwcs.co.uk"
+weight = 17
+
+[barbecue.roles.barbecue_officer]
+title = "Barbecue Officer"
+plural = "Barbecue Officers"
+cat_weight = 1
+people = ["Segev Ash"]
